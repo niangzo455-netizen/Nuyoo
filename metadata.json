@@ -1,0 +1,6 @@
+{
+  "name": "Nuyoo — Cartes de Vœux Numériques",
+  "description": "Plateforme de création et de partage de cartes de vœux numériques interactives avec animations et assistance IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

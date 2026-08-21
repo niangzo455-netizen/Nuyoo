@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-handwriting: 'Caveat', cursive, sans-serif;
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .font-handwriting {
+    font-family: var(--font-handwriting);
+  }
+}
+
+/* Elegant Dark Baseline styling */
+html, body {
+  min-height: 100%;
+  font-family: var(--font-sans);
+  background-color: #0F0F0F;
+  color: #E0E0E0;
+  overflow-x: hidden;
+}
+
+/* Custom 3D envelope perspective */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Elegant Dark glow effects */
+.glow-amber {
+  box-shadow: 0 0 60px -10px rgba(245, 158, 11, 0.18);
+}
+
+.glow-subtle {
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+}
+
